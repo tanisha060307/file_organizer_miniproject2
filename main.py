@@ -1,5 +1,5 @@
 import os
-import shutil
+import shutil #helps perform file operations such as moving and copying
 
 def organize_files(directory):
     # Get a list of all files in the directory
