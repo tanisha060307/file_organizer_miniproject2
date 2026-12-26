@@ -23,6 +23,7 @@ def organize_files(directory):
             os.path.join(directory, file),
             os.path.join(directory, folder_name, file)
         )
+print("File organization complete!")
 
 directory = r"C:\Users\TANISHA\OneDrive\Desktop\test"
 organize_files(directory)
