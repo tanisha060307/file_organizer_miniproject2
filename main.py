@@ -23,6 +23,23 @@ def organize_files(directory):
             os.path.join(directory, file),
             os.path.join(directory, folder_name, file)
         )
+while True:
+    print("\n===== FILE ORGANIZER =====")
+    print("1. Organize Files")
+    print("2. Exit")
+
+    choice = input("Enter your choice: ")
+
+    if choice == "1":
+        directory = input("Enter folder path: ")
+        organize_files(directory)
+
+    elif choice == "2":
+        print("Exiting File Organizer...")
+        break
+
+    else:
+        print("Invalid choice! Try again.")
 print("File organization complete!")
 
 directory = r"C:\Users\TANISHA\OneDrive\Desktop\test"
