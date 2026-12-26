@@ -23,6 +23,7 @@ def organize_files(directory):
             os.path.join(directory, file),
             os.path.join(directory, folder_name, file)
         )
+    
 while True:
     print("\n===== FILE ORGANIZER =====")
     print("1. Organize Files")
@@ -40,7 +41,4 @@ while True:
 
     else:
         print("Invalid choice! Try again.")
-print("File organization complete!")
 
-directory = r"C:\Users\TANISHA\OneDrive\Desktop\test"
-organize_files(directory)
