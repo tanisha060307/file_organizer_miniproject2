@@ -15,5 +15,14 @@ def organize_files(directory):
             folder_name = file_extension.upper() + "_files"
         else:
             folder_name = "Other_files"
+        # create the folder if it doesn't exist
+        if not os.path.exists(os.path.join(directory, folder_name)):
+            os.makedirs(os.path.join(directory, folder_name))
+        # move the file to the appropriate folder
+        shutil.move(
+            os.path.join(directory, file),
+            os.path.join(directory, folder_name, file)
+        )
+
 directory = r"C:\Users\TANISHA\OneDrive\Desktop\test"
 organize_files(directory)
